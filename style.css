@@ -1,0 +1,40 @@
+/* Botões de configuração */
+.config-buttons {
+  margin-top: 15px;
+}
+
+.config-buttons button {
+  margin: 5px;
+  padding: 8px 14px;
+  background-color: #b33951;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.config-buttons button:hover {
+  background-color: #ff4d6d;
+}
+
+/* Tema escuro */
+.dark-mode {
+  background-color: #121212 !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-mode section {
+  background-color: #1e1e1e;
+  box-shadow: 0 2px 8px rgba(255,255,255,0.1);
+}
+
+.dark-mode h2 {
+  border-bottom: 3px solid #ff4d6d;
+  color: #ffb6c1;
+}
+
+.dark-mode footer {
+  background-color: #000;
+}
